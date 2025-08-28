@@ -1,0 +1,65 @@
+/* comment */
+
+/*
+
+SPECIFICITA
+
+* - vybírá všechny elementy
+tagName - vybírá všechny elementy daného tagu
+.class - začíná tečkou
+#id
+INLINE STYLES
+
+kombinované selektory
+- sel1, sel2  .... pravidla platí pro sel1 i pro sel2
+- sel1 sel2 .... pravidla platí pro sel2, když je potomkem sel1 (přímým i nepřímým)
+- sel1 > sel2 ... pravidla platí pro sel2, když je potomkem sel1 (přímým)
+- sel1sel2 ... pravidla platí pro element, který vuhovuje oběma selektorům
+
+*/
+
+* {
+  color: violet;
+}
+
+p {
+  color: green;
+}
+
+.text-orange {
+  color: orange;
+}
+
+.text-blue {
+  color: blue;
+}
+
+
+h1.bg-yellow {
+  background-color: yellow;
+}
+
+#myPar {
+  color: red;
+}
+
+h1, h2, h3, h4, h5, h6, .text-bold {
+  font-weight: bold;
+}
+
+section p {
+  font-style: italic;
+}
+
+#myPar:nth-child(4) {
+  font-size: 50px;
+}
+/*
+  background color blue
+camelCase ... backgroundColorBlue
+snake_case ... background_color_blue
+kebab-case ... background-color-blue
+
+v CSS pro názvy tříd - kebab-case
+font-size
+*/

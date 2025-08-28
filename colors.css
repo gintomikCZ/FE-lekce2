@@ -1,0 +1,51 @@
+button {
+  /* background-color: #00FF00; */
+  font-size: 40px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5)
+}
+
+/*
+0-9
+10
+99
+
+0-9ABCDEF
+F - 15
+10 - 16
+FF - 15 * 16 + 15 =  255
+*/
+
+/*
+#rrggbb
+#FF0000 - červená
+#00FF00 - zelená
+#0000FF - modrá
+
+#000000 - černá
+#ffffff - bílá
+
+rr = gg = bb => odstín šedi
+
+#fefefe
+#efefef
+#cdcdcd
+#222222
+#444444
+*/
+
+/*
+
+color: rgb(255, 255, 255) - bílá
+rgb(0, 0, 0) - černá
+
+syntaxe rgba
+background-color: rgba(0, 0, 0, 0-1)
+  0 - úplná průhlednost
+  1 - úplná neprůhlednost
+
+*/
+
+body {
+  background-color: yellow;
+}

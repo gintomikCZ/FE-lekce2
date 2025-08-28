@@ -1,0 +1,26 @@
+/*
+absolutní
+  pixel - px
+  cm, mm, in, pt ....
+
+
+
+relativní
+  % - k velikosti rodičovského elementu
+  vw - k šířce viewportu .. 100vw - celá šířka viewportu
+  vh - k výšce viewportu
+  rem - k velikosti písma nastavené v prohlížeči (16px ... 1rem)
+  em - k velikosti písma platné pro daný element
+*/
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
